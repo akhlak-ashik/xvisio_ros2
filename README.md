@@ -554,7 +554,7 @@ Even if hand tracking is not used, some of these dependencies may still be loade
 
 The colored point cloud component was developed by **Akhlak Uz Zaman**, PhD Candidate, Department of Computer Science, The University of Alabama. This implementation is based on XVisio sample code for ToF depth and RGB image acquisition, with both streams registered together for RGB-D point cloud generation.
 
-**Principal Investigator:** Dr. Hongsheng He, Associate Professor, Department of Computer Science, The University of Alabama.
+**Principal Investigator: Dr. Hongsheng He**, Associate Professor, Department of Computer Science, The University of Alabama.
 
 ---
 
