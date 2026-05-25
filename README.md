@@ -28,7 +28,6 @@ The setup was tested with an XVisio vSLAM device and XVisio SDK 3.2.0 on Ubuntu 
 | Colored RGB-D point cloud | Working |
 | RViz2 visualization | Working |
 | `rqt_image_view` support | Working |
-| ROS bag recording | Working |
 | CycloneDDS support for ROS 2 Jazzy | Working |
 
 ---
